@@ -14,3 +14,17 @@ Este projeto usa uma stack de automação moderna com as seguintes tecnologias:
 1. Clonar o repositório:
    ```bash
    git clone https://github.com/meu-usuario/minha-automacao.git
+```
+
+Criar ambiente virtual:
+
+ ```bash
+python -m venv venv
+source venv/bin/activate
+```
+
+Instalar dependências:
+
+ ```bash
+pip install -r requirements.txt
+```
