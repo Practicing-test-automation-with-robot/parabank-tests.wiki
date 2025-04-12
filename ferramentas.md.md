@@ -1,6 +1,3 @@
-
----
-
 ### 📄 `ferramentas.md`
 
 ```markdown
